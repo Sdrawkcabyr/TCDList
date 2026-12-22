@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Mattone";
+    src: url("/assets/fonts/Mattone.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 h1,
 .type-h1,
 .type-headline-lg {
