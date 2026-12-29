@@ -1,1 +1,11 @@
-sdf
+{
+    "id": 347827424,
+    "name": "test level 1",
+    "author": "pijeon",
+    "creators": ["pijeon"],
+    "verifier": "pijeon",
+    "verification": "https://youtu.be/4f_5gQVCsbw?si=43pZpOtXsEgDtMPA",
+    "percentToQualify": "67",
+    "Length": "16s",
+    "records": []
+}
